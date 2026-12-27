@@ -1,0 +1,15 @@
+BioTCA 4.0.1 · recursos fonéticos incorporados localmente
+
+CMUdict, distribuido con cmudict 1.1.1. Archivo sin cambios. Ver CMUdict-LICENSE.txt.
+https://github.com/cmusphinx/cmudict
+
+Medical Pronunciation Dictionary. Copyright (c) 2026 Telnyx, Inc.
+https://github.com/team-telnyx/medical-pronunciation-dictionary/tree/f144cfd9676062218c1a1a046f70596b09afd84e
+Datos CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Se extrajeron recuentos de sílabas de los alias, se separaron términos y se seleccionaron siglas. Ver LICENSE-DATA.
+
+WikiPronunciationDict de Daniel Wolf, basado en Wiktionary.
+https://github.com/DanielSWolf/wiki-pronunciation-dict/tree/bbad73d8648fe22f4ffbaff72cc1b61ac6c0aabc
+Se derivaron recuentos de núcleos vocálicos de las pronunciaciones inglesas con recuento estable. Se conserva LICENCIA_WIKI.txt del repositorio. Reconocimiento a los colaboradores de https://en.wiktionary.org/ (https://creativecommons.org/licenses/by-sa/4.0/).
+
+Licencias y atribuciones de los autores originales. No se presupone que los autores hayan validado BioTCA.

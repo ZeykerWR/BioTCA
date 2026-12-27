@@ -1,0 +1,6 @@
+title,n_words,has_colon_subtitle,total_syllables,mean_syllables_per_word,flesch_title,complex_words_3,complex_ratio_3,fog_title_3,complex_words_4,complex_ratio_4,fog_title_4,acronym_count,acronym_ratio,number_count,number_ratio
+Heart rhythm and sleep in adults,6,0,8,1.333333333333333,87.94500000000002,0,0,2.4,0,0,2.4,0,0,0,0
+Long-term monitoring of HbA1c in 24 volunteers,7,0,13,1.857142857142857,42.61571428571432,2,0.2857142857142857,14.22857142857143,1,0.1428571428571428,8.514285714285714,1,0.1428571428571428,2,0.2857142857142857
+Ischaemia and recovery after exercise,5,0,13,2.6,-18.19999999999996,3,0.6,26,1,0.2,10,0,0,0,0
+An ECG study of beta-blockers in older adults,8,0,14,1.75,50.66500000000002,1,0.125,8.200000000000001,1,0.125,8.200000000000001,1,0.125,0,0
+Does daily walking change blood pressure?,6,0,9,1.5,73.84500000000001,0,0,2.4,0,0,2.4,0,0,0,0
