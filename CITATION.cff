@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "Cite Aitor Vázquez Barrios and Ramón Baeza Trinidad, BioTCA, the version and its DOI (if available) when reporting results. See LICENSE.md for noncommercial use terms."
 title: "BioTCA: Biomedical Title Complexity Analyzer"
 type: software
+doi: "10.5281/zenodo.25691688"
+date-released: "2026-12-27"
 url: "https://github.com/ZeykerWR/BioTCA"
 version: "4.0.1"
 authors:

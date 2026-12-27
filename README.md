@@ -17,7 +17,9 @@ BioTCA calculates title-level Fog and Flesch measures, counts acronyms and numbe
 
 This repository contains documentation, citation metadata and synthetic examples. The implementation is private. The [BioTCA Noncommercial Use License 1.0](LICENSE.md) permits noncommercial personal, educational and research use of the unmodified program. Cite both authors, the software and its version when reporting results. Commercial use, redistribution and derivative versions require written permission, subject to statutory exceptions. See the [Spanish terms](LICENSE.md) and [separate dictionary notices](THIRD_PARTY.md).
 
-> Vázquez Barrios, A., & Baeza Trinidad, R. (2026). BioTCA: Biomedical Title Complexity Analyzer (version 4.0.1) [Computer software].
+[Request access on Zenodo](https://doi.org/10.5281/zenodo.25691688) · State your intended use and confirm acceptance of the license.
+
+> Vázquez Barrios, A., & Baeza Trinidad, R. (2026). BioTCA: Biomedical Title Complexity Analyzer (version 4.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25691688
 
 ## Try the Windows package
 
