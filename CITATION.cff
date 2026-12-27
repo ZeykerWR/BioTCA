@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite Aitor Vázquez Barrios, BioTCA, the version and its DOI (if available) when reporting results. See LICENSE.md for noncommercial use terms."
+message: "Cite Aitor Vázquez Barrios and Ramón Baeza Trinidad, BioTCA, the version and its DOI (if available) when reporting results. See LICENSE.md for noncommercial use terms."
 title: "BioTCA: Biomedical Title Complexity Analyzer"
 type: software
 url: "https://github.com/ZeykerWR/BioTCA"
@@ -8,7 +8,11 @@ authors:
   - family-names: "Vázquez Barrios"
     given-names: "Aitor"
     orcid: "https://orcid.org/0000-0001-7196-4374"
-    affiliation: "Grupo de Investigación en Cuidados y Salud (GRUPAC), Universidad de La Rioja, Logroño, Spain"
+    affiliation: "Grupo de Investigación en Cuidados y Salud (GRUPAC), Universidad de La Rioja, Logroño, Spain; Hospital Universitario San Pedro, Logroño, Spain"
+  - family-names: "Baeza Trinidad"
+    given-names: "Ramón"
+    orcid: "https://orcid.org/0000-0002-7854-3115"
+    affiliation: "Grupo de Investigación en Cuidados y Salud (GRUPAC), Universidad de La Rioja, Logroño, Spain; Hospital Universitario San Pedro, Logroño, Spain"
 abstract: >-
   Windows software for reproducible analysis of English biomedical article titles.
   BioTCA reports token counts, syllable estimates, acronym and number frequencies,

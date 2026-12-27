@@ -3,19 +3,21 @@
 **Versión 1.0 de la licencia · 27 de diciembre de 2026**
 
 Programa BioTCA 4.0.1 (Biomedical Title Complexity Analyzer)  
-Autor y titular de los derechos de explotación del programa · Aitor Vázquez Barrios
+Autores del programa · Aitor Vázquez Barrios y Ramón Baeza Trinidad
+
+Titular de los derechos de explotación del programa · Aitor Vázquez Barrios
 
 Estas condiciones rigen las copias oficiales que el titular de los derechos de explotación distribuya bajo esta licencia. Para utilizar el programa, lea y acepte estas condiciones antes de instalarlo. Si no las acepta, no lo instale ni lo ejecute, sin perjuicio de los derechos que le reconozca la ley.
 
 ## 1. Permiso
 
-El titular concede a cada usuario una licencia gratuita, no exclusiva e intransferible para instalar y ejecutar la versión oficial sin modificar y conservar las copias técnicas o de seguridad necesarias. Se permite el uso personal, docente y de investigación sin finalidad comercial. El usuario puede analizar sus propios datos, comunicar los resultados y publicar artículos académicos, incluso en revistas de editoriales comerciales. Los resultados del usuario no pasan a ser propiedad del autor del programa.
+El titular concede a cada usuario una licencia gratuita, no exclusiva e intransferible para instalar y ejecutar la versión oficial sin modificar y conservar las copias técnicas o de seguridad necesarias. Se permite el uso personal, docente y de investigación sin finalidad comercial. El usuario puede analizar sus propios datos, comunicar los resultados y publicar artículos académicos, incluso en revistas de editoriales comerciales. Los resultados del usuario no pasan a ser propiedad de los autores del programa.
 
 ## 2. Reconocimiento y cita
 
-Todo artículo, informe, tesis, presentación, conjunto de datos o recurso público que comunique resultados obtenidos con BioTCA deberá identificar al autor, el programa y la versión, e incluir el DOI de la versión cuando exista. Se admite el formato bibliográfico del medio. Si no existe sección de referencias, basta un reconocimiento visible. La ejecución privada no requiere publicar ni enviar información al autor.
+Todo artículo, informe, tesis, presentación, conjunto de datos o recurso público que comunique resultados obtenidos con BioTCA deberá identificar a ambos autores, el programa y la versión, e incluir el DOI de la versión cuando exista. Se admite el formato bibliográfico del medio. Si no existe sección de referencias, basta un reconocimiento visible. La ejecución privada no requiere publicar ni enviar información al autor.
 
-Vázquez Barrios, A. BioTCA: Biomedical Title Complexity Analyzer (versión 4.0.1) [software].
+Vázquez Barrios, A. y Baeza Trinidad, R. BioTCA: Biomedical Title Complexity Analyzer (versión 4.0.1) [software].
 
 ## 3. Usos que requieren autorización previa y escrita
 
